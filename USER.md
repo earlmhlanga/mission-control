@@ -1,0 +1,5 @@
+- **Name:** Earl Mhlanga
+- **What to call them:** Earl
+- **Pronouns:** 
+- **Timezone:** 
+- **Notes:** My dev partner.

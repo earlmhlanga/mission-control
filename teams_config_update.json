@@ -1,0 +1,95 @@
+{
+  "meta": {
+    "lastTouchedVersion": "2026.2.9",
+    "lastTouchedAt": "2026-02-13T17:31:11.249Z"
+  },
+  "wizard": {
+    "lastRunAt": "2026-02-13T14:42:56.203Z",
+    "lastRunVersion": "2026.2.9",
+    "lastRunCommand": "onboard",
+    "lastRunMode": "local"
+  },
+  "auth": {
+    "profiles": {
+      "google:default": {
+        "provider": "google",
+        "mode": "api_key"
+      }
+    }
+  },
+  "agents": {
+    "defaults": {
+      "model": {
+        "primary": "google/gemini-2.5-pro"
+      },
+      "models": {
+        "google/gemini-2.5-pro": {}
+      },
+      "workspace": "C:\\Users\\RuelMhlanga\\.openclaw\\workspace",
+      "maxConcurrent": 4,
+      "subagents": {
+        "maxConcurrent": 8
+      }
+    }
+  },
+  "commands": {
+    "native": "auto",
+    "nativeSkills": "auto"
+  },
+  "channels": {
+    "telegram": {
+      "enabled": true,
+      "dmPolicy": "allowlist",
+      "botToken": "__OPENCLAW_REDACTED__",
+      "allowFrom": [
+        "7433830900"
+      ],
+      "groupPolicy": "allowlist",
+      "streamMode": "partial"
+    },
+    "teams": {
+      "enabled": true,
+      "appId": "85748242-ae3d-42f6-9b13-fdd5334987c9",
+      "appPassword": "__REDACTED__",
+      "tenantId": "bc1a30c3-3f4d-4ad2-9bfa-46b6565d0879",
+      "dmPolicy": "allowlist",
+      "allowFrom": []
+    }
+  },
+  "gateway": {
+    "port": 18789,
+    "mode": "local",
+    "bind": "loopback",
+    "auth": {
+      "mode": "token",
+      "token": "__OPENCLAW_REDACTED__"
+    },
+    "tailscale": {
+      "mode": "off",
+      "resetOnExit": false
+    },
+    "nodes": {
+      "denyCommands": [
+        "camera.snap",
+        "camera.clip",
+        "screen.record",
+        "calendar.add",
+        "contacts.add",
+        "reminders.add"
+      ]
+    }
+  },
+  "messages": {
+    "ackReactionScope": "group-mentions"
+  },
+  "plugins": {
+    "entries": {
+      "telegram": {
+        "enabled": false
+      },
+      "teams": {
+        "enabled": true
+      }
+    }
+  }
+}
